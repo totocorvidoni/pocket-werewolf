@@ -1,4 +1,4 @@
-import { LanguageCode } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
 
 /** `**bold**` marks what is written on the screen of GitHub or Supabase, which are in English. */
 interface SetupText {
@@ -16,7 +16,7 @@ interface SetupText {
   byHand: string;
 }
 
-export const SETUP: Record<LanguageCode, SetupText> = {
+export const SETUP: Record<SiteLanguage, SetupText> = {
   tr: {
     tabTitle: 'Kendi Pocket Werewolf sunucunu kur, adım adım',
     link: 'Kendi sunucunu kur',

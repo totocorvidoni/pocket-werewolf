@@ -12,6 +12,7 @@ export const SUPPORTED_LANGUAGES: LanguageMeta[] = [
   { code: 'tr', name: 'Türkçe' },
   { code: 'fr', name: 'Français' },
   { code: 'de', name: 'Deutsch' },
+  { code: 'es', name: 'Español' },
 ];
 
 export type TranslationTree = {
@@ -23,6 +24,7 @@ const locales: Record<LanguageCode, () => Promise<{ default: TranslationTree }>>
   tr: () => import('./locales/tr'),
   fr: () => import('./locales/fr'),
   de: () => import('./locales/de'),
+  es: () => import('./locales/es'),
 };
 
 /** The texts loaded so far. */

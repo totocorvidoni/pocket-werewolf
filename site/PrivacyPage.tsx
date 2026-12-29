@@ -1,10 +1,10 @@
-import { LanguageCode } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
 import { HELP, LanguageNav, Page, pathOf, PlayButton } from './parts';
 import { PRIVACY } from './privacy';
 import { TEXTS } from './texts';
 
 interface PrivacyPageProps {
-  language: LanguageCode;
+  language: SiteLanguage;
   playUrl: string;
   /** From this page to the first one of the website, which is in Turkish */
   root: string;

@@ -342,7 +342,7 @@ export interface SupabaseCredentials {
   isConfigured: boolean;
 }
 
-export type LanguageCode = 'en' | 'tr' | 'fr' | 'de';
+export type LanguageCode = 'en' | 'tr' | 'fr' | 'de' | 'es';
 
 export interface LanguageMeta {
   code: LanguageCode;

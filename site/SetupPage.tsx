@@ -1,4 +1,4 @@
-import { LanguageCode } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
 import { LanguageNav, Page, pathOf, PlayButton, Press, rich, Screen } from './parts';
 import { SETUP } from './setup';
 import { TEXTS } from './texts';
@@ -57,7 +57,7 @@ const SCREENS = {
 };
 
 interface SetupPageProps {
-  language: LanguageCode;
+  language: SiteLanguage;
   playUrl: string;
   /** From this page to the first one of the website, which is in Turkish */
   root: string;

@@ -1,4 +1,4 @@
-import { LanguageCode } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
 
 export interface SiteText {
   languageName: string;
@@ -19,7 +19,7 @@ export interface SiteText {
   footer: { source: string; roles: string; devkit: string };
 }
 
-export const TEXTS: Record<LanguageCode, SiteText> = {
+export const TEXTS: Record<SiteLanguage, SiteText> = {
   tr: {
     languageName: 'Türkçe',
     title: 'Pocket Werewolf: arkadaşlarınla Kurtadam (Vampir Köylü) oyna',

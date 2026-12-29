@@ -53,7 +53,7 @@ it('detectLanguage checks navigator.languages before falling back to Turkish', (
     Object.defineProperty(navigator, 'languages', { value: ['it-IT', 'it', 'en-US'], configurable: true });
     expect(detectLanguage()).toBe('en');
 
-    Object.defineProperty(navigator, 'languages', { value: ['it-IT', 'es-ES'], configurable: true });
+    Object.defineProperty(navigator, 'languages', { value: ['it-IT', 'pt-PT'], configurable: true });
     expect(detectLanguage()).toBe('tr');
   } finally {
     if (origLang) Object.defineProperty(Navigator.prototype, 'language', origLang);

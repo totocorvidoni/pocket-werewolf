@@ -1,5 +1,6 @@
 import { ROLES } from '@/config/roles';
-import { LanguageCode, RoleId } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
+import { RoleId } from '@/types/game';
 import { FACTION_MARKS } from '@/woodcut/cuts';
 import RoleCut from '@/woodcut/RoleCut';
 import WolfAndSun from '@/woodcut/WolfAndSun';
@@ -17,7 +18,7 @@ const CARDS: RoleId[] = [
 const SHEETS = Array.from({ length: CARDS.length / PER_SHEET }, (_, i) => CARDS.slice(i * PER_SHEET, (i + 1) * PER_SHEET));
 
 interface CardsPageProps {
-  language: LanguageCode;
+  language: SiteLanguage;
   playUrl: string;
   /** From this page to the first one of the website, which is in Turkish */
   root: string;

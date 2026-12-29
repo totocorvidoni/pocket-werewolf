@@ -1,7 +1,8 @@
 import { CSSProperties } from 'react';
 import { ROLE_FIGURES } from '@/config/roleFigures';
 import { ROLES } from '@/config/roles';
-import { LanguageCode, RoleId } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
+import { RoleId } from '@/types/game';
 import { FACTION_MARKS } from '@/woodcut/cuts';
 import RoleCut from '@/woodcut/RoleCut';
 import { LanguageNav, Page, pathOf, PlayButton } from './parts';
@@ -10,7 +11,7 @@ import { TEXTS } from './texts';
 
 interface RolePageProps {
   role: RoleId;
-  language: LanguageCode;
+  language: SiteLanguage;
   playUrl: string;
   /** From this page to the first one of the website, which is in Turkish */
   root: string;

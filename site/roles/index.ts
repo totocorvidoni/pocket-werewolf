@@ -1,4 +1,5 @@
-import { LanguageCode, RoleId } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
+import { RoleId } from '@/types/game';
 import de from './de';
 import en from './en';
 import fr from './fr';
@@ -15,4 +16,4 @@ export interface RolePageText {
   roles: Record<RoleId, { rules: string; tips: string[] }>;
 }
 
-export const ROLE_PAGES: Record<LanguageCode, RolePageText> = { tr, en, de, fr };
+export const ROLE_PAGES: Record<SiteLanguage, RolePageText> = { tr, en, de, fr };

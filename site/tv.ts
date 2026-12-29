@@ -1,4 +1,4 @@
-import { LanguageCode } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
 
 /** `{invite}`, `{show}`, `{open}`, `{narrator}` and `{sound}` become the names that the game uses for them. */
 interface TvText {
@@ -18,7 +18,7 @@ interface TvText {
   help: [string, string][];
 }
 
-export const TV: Record<LanguageCode, TvText> = {
+export const TV: Record<SiteLanguage, TvText> = {
   tr: {
     tabTitle: 'Vampir Köylü’yü televizyonda aç: Pocket Werewolf TV ekranı',
     link: 'Oyunu televizyonda aç',

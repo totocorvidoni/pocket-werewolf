@@ -1,4 +1,5 @@
-import type { LanguageCode, RoleId } from '@/types/game';
+import type { SiteLanguage as LanguageCode } from '@/config/website';
+import type { RoleId } from '@/types/game';
 import type { SoundName } from '@/utils/sounds';
 
 export type CompositionId =

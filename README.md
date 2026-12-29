@@ -72,7 +72,7 @@ It runs in the browser and can be installed to a phone's home screen. There is n
 - **Accessible controls.** Buttons have names and say what is selected, and dialogs work with a keyboard and a screen reader.
 - **Private chats.** The wolves plan at night in their own channel, and eliminated players talk in ghost chat.
 - **Something to do for the dead.** Eliminated players guess each night whom the wolves will take, and name their suspects by day. Nobody alive learns the guesses, and the last page shows the best ghost.
-- **Four languages.** English, Turkish, French and German.
+- **Five languages.** English, Turkish, French, German and Spanish.
 - **A TV as the village square.** Open the game on a TV, laptop or tablet with `/?tv` at the end of the address, and scan the code there with the host's phone ([step by step](https://about.pocketwerewolf.com.tr/en/tv/)). It takes no seat. The lobby shows a QR code to join, and the game shows the phase, the clock, the living and the dead, and the votes. It never shows a secret.
 - **A score for the evening.** From the second game in a room on, the lobby and the end page show how often each person has won. Bots are not counted.
 - **One phone for several people.** Someone without a phone? Add them in the lobby and pass your phone around. A page between two people keeps everyone's role to themselves.

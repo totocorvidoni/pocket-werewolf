@@ -1,5 +1,6 @@
 import { ROLES } from '@/config/roles';
-import { LanguageCode, RoleId, Team } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
+import { RoleId, Team } from '@/types/game';
 import { FACTION_MARKS } from '@/woodcut/cuts';
 import Head from '@/woodcut/Head';
 import RoleCut from '@/woodcut/RoleCut';
@@ -18,7 +19,7 @@ const HEADWEAR = ['👨‍🌾', '🕵️', '🌙', '👑', '🔮'];
 const SUMS = ['12', '13', '15', '11'];
 
 interface SiteProps {
-  language: LanguageCode;
+  language: SiteLanguage;
   playUrl: string;
   /** From this page to the first one, which is in Turkish */
   root: string;

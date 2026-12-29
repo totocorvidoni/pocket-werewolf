@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ROLE_FIGURES } from '@/config/roleFigures';
 import { ROLES } from '@/config/roles';
+import { useGame } from '@/context/GameContext';
 import { useTranslation } from '@/context/LanguageContext';
 import { Team } from '@/types/game';
 import { haptics } from '@/utils/haptics';
@@ -15,9 +16,12 @@ const FILTERS: { team: 'all' | Team; label: string }[] = [
   { team: 'neutral', label: 'modals.neutralTeamFilter' }
 ];
 
-/** Every role with its picture, and how a game goes. */
+const RULES = ['goal', 'night', 'day', 'voting', 'wins', 'roles'];
+
+/** The rules, and every role with its picture. */
 export default function RoleGuideModal({ onClose }: { onClose: () => void }) {
   const { t } = useTranslation();
+  const { room } = useGame();
   const [filter, setFilter] = useState<'all' | Team>('all');
   const [search, setSearch] = useState<string>('');
 
@@ -29,9 +33,16 @@ export default function RoleGuideModal({ onClose }: { onClose: () => void }) {
 
   return (
     <Sheet title={t('modals.guideTitle')} onClose={onClose}>
+      {/* In a game people come here to look up a role */}
+      <details className="woodcut-details mb-5" open={!room}>
+        <summary>{t('rules.title')}</summary>
+        {RULES.map(rule => (
+          <p key={rule}><strong>{t(`rules.${rule}Title`)}.</strong> {t(`rules.${rule}`)}</p>
+        ))}
+      </details>
+
       <div className="woodcut-guide">
         <div className="woodcut-guide-tools">
-          <p className="woodcut-ask">{t('modals.guideObjective')}</p>
           <div className="woodcut-choices" role="group" aria-label={t('modals.guideTitle')}>
             {FILTERS.map(({ team, label }) => (
               <button
@@ -75,13 +86,6 @@ export default function RoleGuideModal({ onClose }: { onClose: () => void }) {
           {roles.length === 0 && <p role="status" className="woodcut-ask">{t('modals.noRolesFound')}</p>}
         </div>
       </div>
-
-      <h3 className="woodcut-subtitle">{t('landing.flowTitle')}</h3>
-      <ol className="woodcut-steps">
-        {[1, 2, 3, 4].map(step => (
-          <li key={step}><strong>{t(`landing.step${step}Title`)}.</strong> {t(`landing.step${step}Desc`)}</li>
-        ))}
-      </ol>
     </Sheet>
   );
 }

@@ -15,3 +15,12 @@ it('says how each role fared in the simulation', () => {
   const { wins, survives, firstNight } = ROLE_FIGURES.Witch;
   expect(within(witch).getByText(`Wins ${wins}%. Alive at the end ${survives}%, killed in the first night ${firstNight}%.`)).toBeInTheDocument();
 });
+
+it('opens on the rules, from the goal to the main roles', () => {
+  localStorage.setItem('PW_LANGUAGE', 'es');
+  render(<LanguageProvider><RoleGuideModal onClose={vi.fn()} /></LanguageProvider>);
+  const rules = screen.getByText('Cómo se juega').closest('details')!;
+  expect(rules.open).toBe(true);
+  expect([...rules.querySelectorAll('strong')].map(title => title.textContent))
+    .toEqual(['Objetivo.', 'Noche.', 'Día.', 'Votación.', 'Quién gana.', 'Roles principales.']);
+});

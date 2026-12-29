@@ -77,7 +77,7 @@ When adding a role:
 2. Add the role definition, Turkish name/description, team, assets, and night behavior to `src/config/roles.ts`.
 3. Draw its picture in `src/woodcut/RoleCut.tsx`.
 4. Add it to `private.roles` in `supabase/schema.sql` and a new migration, and write its night or win behavior in the functions there.
-5. Add its name and description to all four locales in `src/i18n/locales/`.
+5. Add its name and description to all five locales in `src/i18n/locales/`.
 6. Add tests in `tests/supabase/`, and play the role in `tests/e2e/everyRole.spec.ts`.
 7. Describe it in `docs/ROLES.md` and write its page of the website in `site/roles/`.
 

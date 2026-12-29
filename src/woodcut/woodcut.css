@@ -696,8 +696,6 @@
     border-bottom: 0;
   }
   .woodcut-guide .woodcut-role { width: 7.5rem; }
-  .woodcut-guide ~ .woodcut-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.5rem 2.5rem; }
-  .woodcut-guide ~ .woodcut-steps li + li { margin-top: 0; }
 }
 @media (min-width: 60em) and (min-height: 40em) {
   .woodcut-guide-tools { position: sticky; top: 0; align-self: start; }

@@ -36,7 +36,8 @@ const ShareModal = lazy(() => import('@/components/modals/ShareModal'));
 
 const REPO_URL = 'https://github.com/AtaCanYmc/pocket-werewolf';
 const FOOTER_LINKS = [
-  { href: REPO_URL, label: 'landing.sourceLink' },
+  // The GPL asks for the source of this version, not of the original
+  { href: 'https://github.com/totocorvidoni/pocket-werewolf', label: 'landing.sourceLink' },
   { href: `${REPO_URL}/issues`, label: 'landing.issueLink' },
 ];
 

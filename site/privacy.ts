@@ -1,4 +1,4 @@
-import { LanguageCode } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
 
 /**
  * What the game keeps about people. Change it together with what is stored: the tables in
@@ -15,7 +15,7 @@ interface PrivacyText {
   contact: string;
 }
 
-export const PRIVACY: Record<LanguageCode, PrivacyText> = {
+export const PRIVACY: Record<SiteLanguage, PrivacyText> = {
   tr: {
     tabTitle: 'Gizlilik ve KVKK aydınlatma metni | Pocket Werewolf',
     link: 'Gizlilik',

@@ -1,5 +1,5 @@
 import { QRCodeSVG } from 'qrcode.react';
-import { LanguageCode } from '@/types/game';
+import type { SiteLanguage } from '@/config/website';
 import { LanguageNav, Page, pathOf, PlayButton, Press, rich, Screen } from './parts';
 import { TEXTS } from './texts';
 import { TV } from './tv';
@@ -9,7 +9,7 @@ const BROWSER = 'https://play.google.com/store/apps/details?id=com.phlox.tvwebbr
 const CODE = 'WOLFTV';
 
 interface TvPageProps {
-  language: LanguageCode;
+  language: SiteLanguage;
   playUrl: string;
   /** From this page to the first one of the website, which is in Turkish */
   root: string;

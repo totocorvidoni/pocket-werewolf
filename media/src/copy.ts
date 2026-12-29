@@ -2,7 +2,8 @@ import deLocale from '@/i18n/locales/de';
 import enLocale from '@/i18n/locales/en';
 import frLocale from '@/i18n/locales/fr';
 import trLocale from '@/i18n/locales/tr';
-import type { LanguageCode, RoleId } from '@/types/game';
+import type { SiteLanguage as LanguageCode } from '@/config/website';
+import type { RoleId } from '@/types/game';
 import { GAME_FACTS } from './tokens';
 
 const LOCALES = { en: enLocale, tr: trLocale, de: deLocale, fr: frLocale } as const;

@@ -4,7 +4,7 @@ import { MAX_DECK_NAME, MAX_DECKS, NamedDeck, savedDecks } from '@/utils/savedDe
 import { AVATARS } from '@/utils/session';
 
 export const OLD_ADDRESS_MARK = '#from-old-address=';
-const LANGUAGES = ['tr', 'en', 'de', 'fr'];
+const LANGUAGES = ['tr', 'en', 'de', 'fr', 'es'];
 
 const isDeck = (value: unknown): value is NamedDeck => {
   const { name, deck } = (value ?? {}) as Partial<NamedDeck>;

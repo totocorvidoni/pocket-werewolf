@@ -10,7 +10,7 @@ const placeholders = (text: string) => (text.match(/\{+\w+\}+/g) ?? []).sort();
 
 const english = flatten(translations.en!);
 
-describe.each(['tr', 'fr', 'de'] as const)('translations: %s', (locale) => {
+describe.each(['tr', 'fr', 'de', 'es'] as const)('translations: %s', (locale) => {
   const texts = flatten(translations[locale]!);
 
   it('has the same keys as English', () => {

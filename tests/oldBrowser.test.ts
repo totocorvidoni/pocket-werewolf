@@ -24,7 +24,7 @@ it('leaves the page to the app in a browser that can run it', () => {
   expect(document.body.innerHTML).toBe('<div id="root"></div>');
 });
 
-it.each([['tr-TR', 'Tarayıcın'], ['en-US', 'Your browser'], ['de', 'Dein Browser'], ['fr-CA', 'Ton navigateur'], ['ja', 'Tarayıcın']])('tells an old browser in %s what to do instead of starting the app', (language, start) => {
+it.each([['tr-TR', 'Tarayıcın'], ['en-US', 'Your browser'], ['de', 'Dein Browser'], ['fr-CA', 'Ton navigateur'], ['es-MX', 'Tu navegador'], ['ja', 'Tarayıcın']])('tells an old browser in %s what to do instead of starting the app', (language, start) => {
   vi.spyOn(navigator, 'language', 'get').mockReturnValue(language);
   openInOldBrowser();
   expect(document.getElementById('root')).toBeNull();
