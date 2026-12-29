@@ -12,7 +12,7 @@ export const SUPPORTED_LANGUAGES: LanguageMeta[] = [
   { code: 'tr', name: 'Türkçe' },
   { code: 'fr', name: 'Français' },
   { code: 'de', name: 'Deutsch' },
-  { code: 'es', name: 'Español' },
+  { code: 'es', name: 'Español (Latam)' },
 ];
 
 export type TranslationTree = {

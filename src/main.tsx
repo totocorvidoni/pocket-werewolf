@@ -49,7 +49,7 @@ try {
     tr: ['Oyun yüklenemedi. Bağlantını kontrol et.', 'Yeniden yükle'],
     de: ['Das Spiel konnte nicht geladen werden. Prüfe deine Verbindung.', 'Neu laden'],
     fr: ['Le jeu n’a pas pu être chargé. Vérifiez votre connexion.', 'Recharger'],
-    es: ['No se pudo cargar el juego. Comprueba tu conexión.', 'Volver a cargar']
+    es: ['No se pudo cargar el juego. Revisa tu conexión.', 'Volver a cargar']
   }[language];
   const button = document.createElement('button');
   button.textContent = action;

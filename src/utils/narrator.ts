@@ -7,7 +7,7 @@ import { sound } from '@/utils/audio';
  * default, and set per phone: in one living room, one narrator is enough.
  */
 const STORAGE_KEY = 'PW_NARRATOR';
-const SPEECH_LOCALES: Record<LanguageCode, string> = { en: 'en-US', tr: 'tr-TR', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' };
+const SPEECH_LOCALES: Record<LanguageCode, string> = { en: 'en-US', tr: 'tr-TR', fr: 'fr-FR', de: 'de-DE', es: 'es-MX' };
 const listeners = new Set<() => void>();
 let enabled = false;
 try {
